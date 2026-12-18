@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { stats } from "@/lib/data";
+import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
   title: "السيرة الذاتية",
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 export default function CvPage() {
   return (
     <>
+      <PageStyle href="/css/cv.css" />
       <button className="cv-lang-switcher" id="langSwitcher" aria-label="Switch language">
         <i className="fas fa-globe"></i>
         <span>English</span>
@@ -38,7 +40,8 @@ export default function CvPage() {
           <div className="sidebar-section">
             <h3 data-translate="cv_sidebar_contact">التواصل</h3>
             <div className="contact-item">
-              <a href="/whatsapp/" target="_blank" aria-label="واتساب"><i className="fab fa-whatsapp"></i></a>
+              <i className="fab fa-whatsapp"></i>
+              <a href="/whatsapp/" target="_blank">WhatsApp</a>
             </div>
             <div className="contact-item">
               <i className="fas fa-envelope"></i>

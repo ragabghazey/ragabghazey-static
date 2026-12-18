@@ -1,10 +1,10 @@
 /* Font Awesome 6.5.1, cut down to the icons this site actually uses.
  *
  * The CDN build ships every icon in the library: 273KB of font files for the
- * 59 glyphs here. These subsets are 9KB together and self-hosted, so the page
+ * 68 glyphs here. These subsets are 9KB together and self-hosted, so the page
  * also stops depending on a third party being reachable.
  *
- * Regenerate with scripts/build_icon_font.sh after adding an icon.
+ * Regenerate with scripts/build_icon_font.py after adding an icon.
  * Licence: CC BY 4.0 (icons) / SIL OFL 1.1 (fonts) — fontawesome.com/license
  */
 @font-face {
@@ -47,10 +47,10 @@
     .fa-spin { animation-duration: 2s; animation-iteration-count: 1; }
 }
 
+.fa-arrow-left:before { content: "\f060"; }
 .fa-arrow-right:before { content: "\f061"; }
 .fa-arrow-up-right-from-square:before { content: "\f08e"; }
 .fa-barcode:before { content: "\f02a"; }
-.fa-bolt:before { content: "\f0e7"; }
 .fa-book-open:before { content: "\f518"; }
 .fa-boxes-stacked:before { content: "\f468"; }
 .fa-briefcase:before { content: "\f0b1"; }
@@ -59,21 +59,25 @@
 .fa-building-user:before { content: "\e4da"; }
 .fa-calendar-alt:before { content: "\f073"; }
 .fa-capsules:before { content: "\f46b"; }
+.fa-cart-shopping:before { content: "\f07a"; }
+.fa-chart-line:before { content: "\f201"; }
 .fa-check:before { content: "\f00c"; }
 .fa-chevron-down:before { content: "\f078"; }
 .fa-circle-question:before { content: "\f059"; }
 .fa-clock:before { content: "\f017"; }
 .fa-code:before { content: "\f121"; }
+.fa-code-branch:before { content: "\f126"; }
 .fa-cogs:before { content: "\f085"; }
 .fa-comments:before { content: "\f086"; }
 .fa-cube:before { content: "\f1b2"; }
+.fa-cubes:before { content: "\f1b3"; }
 .fa-database:before { content: "\f1c0"; }
 .fa-docker:before { content: "\f395"; }
 .fa-download:before { content: "\f019"; }
 .fa-envelope:before { content: "\f0e0"; }
 .fa-external-link-alt:before { content: "\f35d"; }
 .fa-file-alt:before { content: "\f15c"; }
-.fa-file-signature:before { content: "\f573"; }
+.fa-file-contract:before { content: "\f56c"; }
 .fa-git-alt:before { content: "\f841"; }
 .fa-globe:before { content: "\f0ac"; }
 .fa-graduation-cap:before { content: "\f19d"; }
@@ -81,12 +85,14 @@
 .fa-industry:before { content: "\f275"; }
 .fa-js:before { content: "\f3b8"; }
 .fa-laptop-code:before { content: "\f5fc"; }
+.fa-layer-group:before { content: "\f5fd"; }
+.fa-life-ring:before { content: "\f1cd"; }
 .fa-linux:before { content: "\f17c"; }
 .fa-magnifying-glass-chart:before { content: "\e522"; }
 .fa-map-location-dot:before { content: "\f5a0"; }
 .fa-motorcycle:before { content: "\f21c"; }
-.fa-paint-brush:before { content: "\f1fc"; }
 .fa-paper-plane:before { content: "\f1d8"; }
+.fa-plug:before { content: "\f1e6"; }
 .fa-print:before { content: "\f02f"; }
 .fa-project-diagram:before { content: "\f542"; }
 .fa-python:before { content: "\f3e2"; }
@@ -95,6 +101,8 @@
 .fa-rocket:before { content: "\f135"; }
 .fa-route:before { content: "\f4d7"; }
 .fa-server:before { content: "\f233"; }
+.fa-shield-halved:before { content: "\f3ed"; }
+.fa-sitemap:before { content: "\f0e8"; }
 .fa-spider:before { content: "\f717"; }
 .fa-spinner:before { content: "\f110"; }
 .fa-star:before { content: "\f005"; }
@@ -105,4 +113,5 @@
 .fa-user:before { content: "\f007"; }
 .fa-user-circle:before { content: "\f2bd"; }
 .fa-users:before { content: "\f0c0"; }
+.fa-vial:before { content: "\f492"; }
 .fa-whatsapp:before { content: "\f232"; }

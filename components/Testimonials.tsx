@@ -20,7 +20,7 @@ export default function Testimonials() {
                   <i className="fas fa-user-circle"></i>
                 </div>
                 <div className="testimonial-info">
-                  <h4>{testimonial.name}</h4>
+                  <h4 dir="auto">{testimonial.name}</h4>
                   {testimonial.country && (
                     <span className="testimonial-country">{testimonial.country}</span>
                   )}
@@ -33,7 +33,7 @@ export default function Testimonials() {
                   </div>
                 </div>
               </div>
-              <p className="testimonial-text">"{testimonial.text}"</p>
+              <p className="testimonial-text" dir="auto">"{testimonial.text}"</p>
             </div>
           ))}
         </div>

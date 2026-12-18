@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
   title: "دراسة حالة: تكامل دفع وشحن",
@@ -16,6 +17,7 @@ export const metadata: Metadata = {
 export default function CasePaymentsShippingPage() {
   return (
     <>
+      <PageStyle href="/css/page-base.css" />
       <div className="wrap">
         <a href="/#portfolio" className="back">→ العودة للأعمال</a>
 

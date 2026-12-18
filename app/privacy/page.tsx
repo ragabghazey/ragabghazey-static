@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
   title: "سياسة الخصوصية",
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <>
+      <PageStyle href="/css/privacy.css" />
       <div className="wrap">
         <a href="/" className="back">→ العودة للموقع</a>
 

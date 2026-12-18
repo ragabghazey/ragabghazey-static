@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
   title: "دراسة حالة: طلبك",
@@ -26,6 +27,7 @@ const breadcrumb = {
 export default function CaseTallabakPage() {
   return (
     <>
+      <PageStyle href="/css/case-tallabak.css" />
       <script type="application/ld+json">{JSON.stringify(breadcrumb)}</script>
 
       <div className="wrap">

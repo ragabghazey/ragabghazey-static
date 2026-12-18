@@ -51,12 +51,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           rel="stylesheet"
         />
         <link rel="stylesheet" href="/css/icons.css" />
-        <link rel="stylesheet" href="/css/style.css" />
-        <link rel="stylesheet" href="/css/cv.css" />
-        <link rel="stylesheet" href="/css/page-base.css" />
-        <link rel="stylesheet" href="/css/case-tallabak.css" />
-        <link rel="stylesheet" href="/css/privacy.css" />
-        <link rel="stylesheet" href="/css/404.css" />
+        {/* Each page links its own stylesheet (see components/PageStyle.tsx).
+            They all style body, h1, p and .btn differently, so loading them
+            together lets the last one (404.css) reshape every page. */}
       </head>
       <body>
         {children}

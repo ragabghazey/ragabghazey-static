@@ -11,6 +11,7 @@ import Faq from "@/components/Faq";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
   title: {
@@ -93,6 +94,7 @@ const jsonLd = {
 export default function HomePage() {
   return (
     <>
+      <PageStyle href="/css/style.css" />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       <Nav />
       <Hero />

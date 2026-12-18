@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
   title: "الصفحة غير موجودة",
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <>
+      <PageStyle href="/css/404.css" />
       <div className="box">
         <div className="code">404</div>
         <h1>الصفحة دي مش موجودة</h1>

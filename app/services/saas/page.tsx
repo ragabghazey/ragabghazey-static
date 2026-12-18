@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
   title: "تطوير منصات SaaS",
@@ -31,6 +32,7 @@ const serviceSchema = {
 export default function ServiceSaasPage() {
   return (
     <>
+      <PageStyle href="/css/page-base.css" />
       <script type="application/ld+json">{JSON.stringify(serviceSchema)}</script>
 
       <div className="wrap">
