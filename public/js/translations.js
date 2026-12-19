@@ -133,6 +133,7 @@ const translations = {
         project14_desc: 'واجهة بحث سريعة فوق قاعدة بيانات كبيرة مع فلاتر متعددة وتصدير النتائج، وصلاحيات مستخدمين ولوحة تحكم للإدارة.',
         // Testimonials Section
         testimonials_title: 'آراء العملاء',
+        testimonials_more: 'عرض كل التقييمات',
         testimonials_subtitle: 'تقييم إيجابي من عملاء محليين ودوليين',
         
         stack_subtitle: 'الأدوات اللي بشتغل بيها من الفكرة لحد التشغيل',
@@ -215,11 +216,11 @@ const translations = {
         cv_stat_years: 'سنوات خبرة',
         cv_stat_clients: 'عميل',
         cv_stat_projects: 'مشروع',
-        cv_stat_satisfaction: 'رضا العملاء',
+        cv_stat_satisfaction: 'تقييم إيجابي',
         
         // CV Page - Sections
         cv_about_title: 'نبذة عني',
-        cv_about_text: 'مطور ويب بخبرة تزيد عن 7 سنوات في تطوير تطبيقات الويب وأتمتة العمليات واستخراج البيانات. متخصص في بناء حلول برمجية متكاملة باستخدام <strong>Django</strong> و <strong>Next.js</strong> مع التركيز على الجودة والأداء والأمان. عملت مع أكثر من 100 عميل من مختلف أنحاء العالم العربي والغربي، وحققت نسبة رضا 100% على منصات العمل الحر. أتميز بالقدرة على فهم متطلبات العميل وتحويلها إلى حلول تقنية فعالة.',
+        cv_about_text: 'مطور ويب بخبرة تزيد عن 7 سنوات في تطوير تطبيقات الويب وأتمتة العمليات واستخراج البيانات. متخصص في بناء حلول برمجية متكاملة باستخدام <strong>Django</strong> و <strong>Next.js</strong> مع التركيز على الجودة والأداء والأمان. عملت مع أكثر من 100 عميل في الخليج ومصر وخارج المنطقة، ولدي أكثر من 60 تقييمًا إيجابيًا على خمسات وUpwork. أتميز بالقدرة على فهم متطلبات العميل وتحويلها إلى حلول تقنية فعالة.',
         cv_experience_title: 'الخبرة العملية',
         cv_exp1_title: 'مطور برمجيات مستقل',
         cv_exp1_company: 'فريلانسر',
@@ -228,7 +229,7 @@ const translations = {
         cv_exp1_item2: 'بناء تطبيقات ويب متكاملة باستخدام Django و Django REST Framework',
         cv_exp1_item3: 'تصميم وتنفيذ أنظمة استخراج بيانات من مواقع متعددة ومعقدة',
         cv_exp1_item4: 'إنشاء بوتات تيليجرام وأنظمة أتمتة للعمليات التجارية',
-        cv_exp1_item5: 'تحقيق تقييم 100% إيجابي من أكثر من 100 عميل',
+        cv_exp1_item5: 'أكثر من 60 تقييمًا إيجابيًا على خمسات وUpwork',
         cv_exp2_title: 'مطور Python',
         cv_exp2_company: 'مشاريع حرة وتعلم ذاتي',
         cv_exp2_date: '2015 - 2019',
@@ -381,6 +382,7 @@ const translations = {
         project14_desc: 'A fast search interface over a large database with multiple filters and result export, plus user permissions and an admin panel.',
         // Testimonials Section
         testimonials_title: 'Client Reviews',
+        testimonials_more: 'Show all reviews',
         testimonials_subtitle: 'positive reviews from local and international clients',
         
         stack_subtitle: 'What I build with, from idea to running system',
@@ -463,11 +465,11 @@ const translations = {
         cv_stat_years: 'Years Experience',
         cv_stat_clients: 'Clients',
         cv_stat_projects: 'Projects',
-        cv_stat_satisfaction: 'Client Satisfaction',
+        cv_stat_satisfaction: 'Positive Reviews',
         
         // CV Page - Sections
         cv_about_title: 'About Me',
-        cv_about_text: 'Web developer with over 7 years of experience in web application development, process automation, and data extraction. Specialized in building comprehensive software solutions using <strong>Django</strong> and <strong>Next.js</strong> with a focus on quality, performance, and security. I have worked with over 100 clients from across the Arab world and the West, achieving a 100% satisfaction rate on freelance platforms. I excel at understanding client requirements and transforming them into effective technical solutions.',
+        cv_about_text: 'Web developer with over 7 years of experience in web application development, process automation, and data extraction. Specialized in building comprehensive software solutions using <strong>Django</strong> and <strong>Next.js</strong> with a focus on quality, performance, and security. I have worked with over 100 clients in the Gulf, Egypt and beyond, with 60+ positive reviews on Khamsat and Upwork. I excel at understanding client requirements and transforming them into effective technical solutions.',
         cv_experience_title: 'Work Experience',
         cv_exp1_title: 'Freelance Software Developer',
         cv_exp1_company: 'Freelancer',
@@ -476,7 +478,7 @@ const translations = {
         cv_exp1_item2: 'Built complete web applications using Django and Django REST Framework',
         cv_exp1_item3: 'Designed and implemented data extraction systems from multiple complex websites',
         cv_exp1_item4: 'Created Telegram bots and business process automation systems',
-        cv_exp1_item5: 'Achieved 100% positive reviews from over 100 clients',
+        cv_exp1_item5: '60+ positive reviews on Khamsat and Upwork',
         cv_exp2_title: 'Python Developer',
         cv_exp2_company: 'Freelance Projects & Self-Learning',
         cv_exp2_date: '2015 - 2019',

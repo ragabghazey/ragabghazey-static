@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageStyle from "@/components/PageStyle";
+import { SiteFooter, SiteHeader } from "@/components/InnerChrome";
 
 export const metadata: Metadata = {
   title: "دراسة حالة: منصة بيانات بـ150 ألف منتج",
@@ -18,6 +19,8 @@ export default function CaseDataPlatformPage() {
   return (
     <>
       <PageStyle href="/css/page-base.css" />
+      <SiteHeader />
+
       <div className="wrap">
         <a href="/#portfolio" className="back">→ العودة للأعمال</a>
 
@@ -91,6 +94,8 @@ export default function CaseDataPlatformPage() {
           </a>
         </div>
       </div>
+
+      <SiteFooter />
     </>
   );
 }

@@ -1,0 +1,120 @@
+/* Header and footer for the service, case-study and privacy pages.
+   Every rule is scoped to .ic-* because those pages style bare a, p, ul and li. */
+.ic-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(255, 255, 255, .92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(99, 102, 241, .14);
+}
+.ic-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+.ic-header .ic-inner {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    height: 66px;
+}
+.ic-logo {
+    font-family: 'Cairo', system-ui, sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #1e293b;
+    text-decoration: none;
+    direction: ltr;
+    line-height: 1;
+}
+.ic-logo span {
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.ic-nav {
+    display: flex;
+    gap: 22px;
+    margin-inline-start: auto;
+}
+.ic-nav a,
+.ic-footer-links a {
+    color: #475569;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .95rem;
+}
+.ic-nav a:hover,
+.ic-footer-links a:hover { color: #4f46e5; }
+.ic-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: .92rem;
+    white-space: nowrap;
+}
+.ic-cta:hover { filter: brightness(1.08); }
+
+.ic-footer {
+    background: #f8fafc;
+    border-top: 1px solid rgba(99, 102, 241, .14);
+    margin-top: 20px;
+    font-family: 'Cairo', system-ui, sans-serif;
+}
+.ic-footer-inner {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.2fr;
+    gap: 28px;
+    padding-top: 40px;
+    padding-bottom: 28px;
+}
+.ic-footer-brand p {
+    margin: 10px 0 0;
+    color: #64748b;
+    font-size: .95rem;
+}
+.ic-footer-links,
+.ic-footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.ic-footer-contact a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .95rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.ic-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 18px;
+    padding-bottom: 26px;
+    border-top: 1px solid rgba(99, 102, 241, .12);
+    color: #64748b;
+    font-size: .85rem;
+}
+.ic-footer-bottom a { color: #64748b; }
+
+@media (max-width: 700px) {
+    .ic-nav { display: none; }
+    .ic-cta { margin-inline-start: auto; }
+    .ic-footer-inner { grid-template-columns: 1fr; gap: 22px; }
+}
+@media print {
+    .ic-header, .ic-footer { display: none; }
+}

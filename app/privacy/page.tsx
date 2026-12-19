@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import PageStyle from "@/components/PageStyle";
+import { SiteFooter, SiteHeader } from "@/components/InnerChrome";
 
 export const metadata: Metadata = {
   title: "سياسة الخصوصية",
@@ -12,6 +13,8 @@ export default function PrivacyPage() {
   return (
     <>
       <PageStyle href="/css/privacy.css" />
+      <SiteHeader />
+
       <div className="wrap">
         <a href="/" className="back">→ العودة للموقع</a>
 
@@ -64,6 +67,8 @@ export default function PrivacyPage() {
           للتسجيل أعلاه هو المصلحة المشروعة في تشغيل الموقع وحمايته وفهم استخدامه.
         </p>
       </div>
+
+      <SiteFooter />
     </>
   );
 }

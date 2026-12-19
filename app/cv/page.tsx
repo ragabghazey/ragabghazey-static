@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { stats } from "@/lib/data";
+import { stats, testimonialsCount } from "@/lib/data";
 import PageStyle from "@/components/PageStyle";
 
 export const metadata: Metadata = {
@@ -108,8 +108,8 @@ export default function CvPage() {
               <div className="stat-item">
                 <div className="stat-icon"><i className="fas fa-star"></i></div>
                 <div className="stat-info">
-                  <div className="number">{stats.satisfaction}%</div>
-                  <div className="label" data-translate="cv_stat_satisfaction">رضا العملاء</div>
+                  <div className="number">{testimonialsCount}+</div>
+                  <div className="label" data-translate="cv_stat_satisfaction">تقييم إيجابي</div>
                 </div>
               </div>
             </div>
@@ -125,7 +125,7 @@ export default function CvPage() {
               data-translate="cv_about_text"
               dangerouslySetInnerHTML={{
                 __html:
-                  "مطور ويب بخبرة تزيد عن 7 سنوات في تطوير تطبيقات الويب وأتمتة العمليات واستخراج البيانات. متخصص في بناء حلول برمجية متكاملة باستخدام <strong>Django</strong> و <strong>Next.js</strong> مع التركيز على الجودة والأداء والأمان. عملت مع أكثر من 100 عميل من مختلف أنحاء العالم العربي والغربي، وحققت نسبة رضا 100% على منصات العمل الحر. أتميز بالقدرة على فهم متطلبات العميل وتحويلها إلى حلول تقنية فعالة.",
+                  "مطور ويب بخبرة تزيد عن 7 سنوات في تطوير تطبيقات الويب وأتمتة العمليات واستخراج البيانات. متخصص في بناء حلول برمجية متكاملة باستخدام <strong>Django</strong> و <strong>Next.js</strong> مع التركيز على الجودة والأداء والأمان. عملت مع أكثر من 100 عميل في الخليج ومصر وخارج المنطقة، ولدي أكثر من 60 تقييمًا إيجابيًا على خمسات وUpwork. أتميز بالقدرة على فهم متطلبات العميل وتحويلها إلى حلول تقنية فعالة.",
               }}
             />
           </section>
@@ -153,7 +153,7 @@ export default function CvPage() {
                   <li data-translate="cv_exp1_item2">بناء تطبيقات ويب متكاملة باستخدام Django و Django REST Framework</li>
                   <li data-translate="cv_exp1_item3">تصميم وتنفيذ أنظمة استخراج بيانات من مواقع متعددة ومعقدة</li>
                   <li data-translate="cv_exp1_item4">إنشاء بوتات تيليجرام وأنظمة أتمتة للعمليات التجارية</li>
-                  <li data-translate="cv_exp1_item5">تحقيق تقييم 100% إيجابي من أكثر من 100 عميل</li>
+                  <li data-translate="cv_exp1_item5">أكثر من 60 تقييمًا إيجابيًا على خمسات وUpwork</li>
                 </ul>
               </div>
             </div>

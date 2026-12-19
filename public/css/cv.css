@@ -891,3 +891,34 @@
             left: auto;
             right: 20px;
         }
+
+        /* Desktop: the action buttons sit at the top of the page next to the
+           language switcher and scroll away with it, instead of floating over
+           the tech icons. Narrow screens keep the floating pill. */
+        @media (min-width: 1025px) {
+            .main-content {
+                padding-bottom: 60px;
+            }
+            .action-buttons {
+                position: absolute;
+                top: 16px;
+                bottom: auto;
+                left: 140px;
+                right: auto;
+                transform: none;
+                padding: 0;
+                background: none;
+                border: none;
+                box-shadow: none;
+                backdrop-filter: none;
+                -webkit-backdrop-filter: none;
+            }
+            .action-buttons .btn {
+                padding: 10px 20px;
+                font-size: 0.9rem;
+            }
+            html[dir="ltr"] .action-buttons {
+                left: auto;
+                right: 140px;
+            }
+        }

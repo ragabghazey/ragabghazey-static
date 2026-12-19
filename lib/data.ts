@@ -6,7 +6,6 @@ export const stats = {
   clients: 100,
   years: 7,
   projects: 150,
-  satisfaction: 100,
 };
 
 export interface Skill {
@@ -240,23 +239,11 @@ const upworkTestimonials: Testimonial[] = [
   { name: "عميل دولي", text: "Ragab was very helpful, quick, responsive, and had no trouble comprehending my task and resolving it in a professional manner. He exceeded our expectation by delivering not only what we asked for but also additional insights.", country: "فريلانسر" },
 ];
 
-const internationalTestimonials: Testimonial[] = [
-  { name: "Tom B.", text: "Ragab delivered exceptional work on our Django project. His attention to detail and ability to handle complex requirements was impressive. Highly recommend for any Python/Django work!", country: "USA 🇺🇸" },
-  { name: "Kate R.", text: "Outstanding Next.js developer! Built our e-commerce platform from scratch with excellent performance and clean code. Will definitely work with him again.", country: "UK 🇬🇧" },
-  { name: "Mark L.", text: "Ragab scraped over 100,000 records for our market research. Delivered on time with perfect data quality. Best scraping service I have used!", country: "Canada 🇨🇦" },
-  { name: "Anna K.", text: "Professional, reliable, and skilled developer. Our Django REST API was delivered with excellent documentation and clean architecture.", country: "Germany 🇩🇪" },
-  { name: "Ben W.", text: "Fantastic experience! Ragab built our automation system that saves us hours every day. Great communication throughout the project.", country: "Australia 🇦🇺" },
-  { name: "Claire D.", text: "Excellent full-stack developer. Built our complete SaaS platform with Django backend and Next.js frontend. Very professional!", country: "France 🇫🇷" },
-  { name: "Omar K.", text: "Best developer in the region for web scraping and automation. Delivered complex project with ease. 5 stars all the way!", country: "UAE 🇦🇪" },
-  { name: "Erik S.", text: "Ragab exceeded our expectations with the Next.js dashboard. Fast, responsive, and beautifully designed. Highly recommended!", country: "Sweden 🇸🇪" },
-];
-
-// Upwork first (featured), then Khamsat, then international — matching the
-// original order before it shuffled them at render time.
+// Upwork first (featured), then Khamsat. Only reviews from those two
+// platforms, so every one of them can be traced back to a real order.
 export const testimonials: Testimonial[] = [
   ...upworkTestimonials,
   ...khamsatTestimonials,
-  ...internationalTestimonials,
 ];
 
 export const testimonialsCount = testimonials.length;

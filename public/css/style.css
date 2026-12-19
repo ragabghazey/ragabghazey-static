@@ -1992,3 +1992,26 @@ html[dir="ltr"] .whatsapp-float {
 .service-link:hover {
     gap: .7rem;
 }
+
+/* Testimonials: first rows only, the rest behind "show all".
+   8 cards fill two rows at 4 and 2 columns, 9 at 3 columns, 6 on phones. */
+.testimonials-grid .testimonial-card:nth-child(n+9) { display: none; }
+@media (max-width: 1200px) and (min-width: 901px) {
+    .testimonials-grid .testimonial-card:nth-child(9) { display: block; }
+}
+@media (max-width: 600px) {
+    .testimonials-grid .testimonial-card:nth-child(n+7) { display: none; }
+}
+.testimonials-more-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+.testimonials-more-toggle:checked ~ .testimonials-grid .testimonial-card { display: block !important; }
+.testimonials-more { text-align: center; margin-top: 1.75rem; }
+.testimonials-more label { cursor: pointer; }
+.testimonials-more-toggle:focus-visible ~ .testimonials-more label { outline: 2px solid var(--primary); outline-offset: 3px; }
+.testimonials-more-toggle:checked ~ .testimonials-more { display: none; }
+.testimonials { position: relative; }

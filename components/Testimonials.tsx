@@ -12,6 +12,14 @@ export default function Testimonials() {
           <span className="testimonial-count">{testimonialsCount}+</span>{" "}
           <span data-translate="testimonials_subtitle">تقييم إيجابي من عملاء محليين ودوليين</span>
         </p>
+        {/* Show the first rows only; the checkbox reveals the rest without
+            any JavaScript, so it cannot clash with main.js or hydration. */}
+        <input
+          type="checkbox"
+          id="testimonials-more"
+          className="testimonials-more-toggle"
+          aria-label="عرض كل التقييمات"
+        />
         <div className="testimonials-grid">
           {testimonials.map((testimonial, i) => (
             <div className="testimonial-card" key={`${testimonial.name}-${i}`}>
@@ -36,6 +44,11 @@ export default function Testimonials() {
               <p className="testimonial-text" dir="auto">"{testimonial.text}"</p>
             </div>
           ))}
+        </div>
+        <div className="testimonials-more">
+          <label htmlFor="testimonials-more" className="btn btn-outline">
+            <span data-translate="testimonials_more">عرض كل التقييمات</span> ({testimonialsCount})
+          </label>
         </div>
       </div>
     </section>
