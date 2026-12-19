@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import PageStyle from "@/components/PageStyle";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "الصفحة غير موجودة",
@@ -10,6 +12,8 @@ export default function NotFound() {
   return (
     <>
       <PageStyle href="/css/404.css" />
+      <Nav langSwitch={false} />
+      <main className="nf-wrap">
       <div className="box">
         <div className="code">404</div>
         <h1>الصفحة دي مش موجودة</h1>
@@ -21,6 +25,8 @@ export default function NotFound() {
           <a href="/#contact" className="btn btn-ghost">تواصل معي</a>
         </div>
       </div>
+      </main>
+      <Footer />
     </>
   );
 }

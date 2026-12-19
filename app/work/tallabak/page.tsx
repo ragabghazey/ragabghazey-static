@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import PageStyle from "@/components/PageStyle";
-import { SiteFooter, SiteHeader } from "@/components/InnerChrome";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 export const metadata: Metadata = {
   title: "دراسة حالة: طلبك",
@@ -31,7 +33,7 @@ export default function CaseTallabakPage() {
       <PageStyle href="/css/case-tallabak.css" />
       <script type="application/ld+json">{JSON.stringify(breadcrumb)}</script>
 
-      <SiteHeader />
+      <Nav langSwitch={false} />
 
       <div className="wrap">
         <a href="/#portfolio" className="back">→ العودة للأعمال</a>
@@ -136,7 +138,8 @@ export default function CaseTallabakPage() {
         </div>
       </div>
 
-      <SiteFooter />
+      <Footer />
+      <WhatsAppFloat />
     </>
   );
 }

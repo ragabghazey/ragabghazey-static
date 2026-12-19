@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import PageStyle from "@/components/PageStyle";
-import { SiteFooter, SiteHeader } from "@/components/InnerChrome";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 export const metadata: Metadata = {
   title: "دراسة حالة: منصة بيانات بـ150 ألف منتج",
@@ -19,7 +21,7 @@ export default function CaseDataPlatformPage() {
   return (
     <>
       <PageStyle href="/css/page-base.css" />
-      <SiteHeader />
+      <Nav langSwitch={false} />
 
       <div className="wrap">
         <a href="/#portfolio" className="back">→ العودة للأعمال</a>
@@ -95,7 +97,8 @@ export default function CaseDataPlatformPage() {
         </div>
       </div>
 
-      <SiteFooter />
+      <Footer />
+      <WhatsAppFloat />
     </>
   );
 }

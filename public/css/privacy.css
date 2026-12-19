@@ -2,7 +2,7 @@
             --ink: #1e293b;
             --muted: #64748b;
             --line: rgba(99, 102, 241, 0.18);
-            --primary: #4f46e5;
+            --primary: #6366f1;
             --bg: #ffffff;
             --panel: #f8fafc;
         }
@@ -13,7 +13,7 @@
             color: var(--ink);
             line-height: 1.9;
         }
-        .wrap { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+        .wrap { max-width: 880px; margin: 0 auto; padding: 48px 22px 80px; }
         .back {
             display: inline-flex; align-items: center; gap: 8px;
             color: var(--primary); text-decoration: none; font-weight: 600;

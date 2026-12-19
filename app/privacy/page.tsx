@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import PageStyle from "@/components/PageStyle";
-import { SiteFooter, SiteHeader } from "@/components/InnerChrome";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 export const metadata: Metadata = {
   title: "سياسة الخصوصية",
@@ -13,7 +15,7 @@ export default function PrivacyPage() {
   return (
     <>
       <PageStyle href="/css/privacy.css" />
-      <SiteHeader />
+      <Nav langSwitch={false} />
 
       <div className="wrap">
         <a href="/" className="back">→ العودة للموقع</a>
@@ -68,7 +70,8 @@ export default function PrivacyPage() {
         </p>
       </div>
 
-      <SiteFooter />
+      <Footer />
+      <WhatsAppFloat />
     </>
   );
 }

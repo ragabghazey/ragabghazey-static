@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import PageStyle from "@/components/PageStyle";
-import { SiteFooter, SiteHeader } from "@/components/InnerChrome";
+import Nav from "@/components/Nav";
+import Footer from "@/components/Footer";
+import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 export const metadata: Metadata = {
   title: "تطوير منصات SaaS",
@@ -36,7 +38,7 @@ export default function ServiceSaasPage() {
       <PageStyle href="/css/page-base.css" />
       <script type="application/ld+json">{JSON.stringify(serviceSchema)}</script>
 
-      <SiteHeader />
+      <Nav langSwitch={false} />
 
       <div className="wrap">
         <a href="/#services" className="back">→ العودة للخدمات</a>
@@ -170,7 +172,8 @@ export default function ServiceSaasPage() {
         </div>
       </div>
 
-      <SiteFooter />
+      <Footer />
+      <WhatsAppFloat />
     </>
   );
 }

@@ -1,10 +1,11 @@
-export default function Footer() {
+export default function Footer({ home = false }: { home?: boolean }) {
+  const at = home ? "#" : "/#";
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer-content">
           <div className="footer-brand">
-            <a href="#home" className="logo">
+            <a href={home ? "#home" : "/"} className="logo">
               <span className="logo-text">Ragab</span>
               <span className="logo-accent">Ghazey</span>
             </a>
@@ -13,10 +14,10 @@ export default function Footer() {
           <div className="footer-links">
             <h4 data-translate="footer_links">روابط سريعة</h4>
             <ul>
-              <li><a href="#home" data-translate="nav_home">الرئيسية</a></li>
-              <li><a href="#services" data-translate="nav_services">الخدمات</a></li>
-              <li><a href="#portfolio" data-translate="nav_portfolio">أعمالي</a></li>
-              <li><a href="#contact" data-translate="nav_contact">تواصل معي</a></li>
+              <li><a href={home ? "#home" : "/"} data-translate="nav_home">الرئيسية</a></li>
+              <li><a href={`${at}services`} data-translate="nav_services">الخدمات</a></li>
+              <li><a href={`${at}portfolio`} data-translate="nav_portfolio">أعمالي</a></li>
+              <li><a href={`${at}contact`} data-translate="nav_contact">تواصل معي</a></li>
             </ul>
           </div>
         </div>

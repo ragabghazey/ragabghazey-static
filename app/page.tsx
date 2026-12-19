@@ -96,7 +96,7 @@ export default function HomePage() {
     <>
       <PageStyle href="/css/style.css" />
       <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
-      <Nav />
+      <Nav home />
       <Hero />
       <Services />
       <Portfolio />
@@ -106,7 +106,7 @@ export default function HomePage() {
       <Process />
       <Faq />
       <Contact />
-      <Footer />
+      <Footer home />
       <WhatsAppFloat />
     </>
   );

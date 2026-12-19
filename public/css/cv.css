@@ -922,3 +922,20 @@
                 right: 140px;
             }
         }
+
+        /* The shared site header sits above the CV: the sticky sidebar starts
+           under it, and the desktop buttons sit just below it. */
+        @media (min-width: 1025px) {
+            .sidebar {
+                top: 84px;
+                height: calc(100vh - 84px);
+            }
+            .action-buttons {
+                top: 100px;
+                left: 60px;
+            }
+            html[dir="ltr"] .action-buttons {
+                left: auto;
+                right: 60px;
+            }
+        }
