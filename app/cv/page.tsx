@@ -50,6 +50,10 @@ export default function CvPage() {
               <i className="fas fa-globe"></i>
               <a href="https://ragabghazey.com" target="_blank">ragabghazey.com</a>
             </div>
+            <div className="contact-item">
+              <i className="fab fa-linkedin"></i>
+              <a href="https://www.linkedin.com/in/ragabghazey" target="_blank" rel="noopener">linkedin.com/in/ragabghazey</a>
+            </div>
           </div>
 
           <div className="sidebar-section">

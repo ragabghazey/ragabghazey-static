@@ -20,6 +20,16 @@ export default function Footer({ home = false }: { home?: boolean }) {
               <li><a href={`${at}contact`} data-translate="nav_contact">تواصل معي</a></li>
             </ul>
           </div>
+          <div className="footer-social">
+            <h4 data-translate="footer_follow">تابعني</h4>
+            <ul>
+              <li>
+                <a href="https://www.linkedin.com/in/ragabghazey" target="_blank" rel="noopener" aria-label="LinkedIn">
+                  <i className="fab fa-linkedin"></i> LinkedIn
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
         <div className="footer-bottom">
           <p data-translate="footer_copyright">&copy; 2026 رجب غازي. جميع الحقوق محفوظة.</p>

@@ -48,7 +48,6 @@
 }
 
 .fa-arrow-left:before { content: "\f060"; }
-.fa-arrow-right:before { content: "\f061"; }
 .fa-arrow-up-right-from-square:before { content: "\f08e"; }
 .fa-barcode:before { content: "\f02a"; }
 .fa-book-open:before { content: "\f518"; }
@@ -87,6 +86,7 @@
 .fa-laptop-code:before { content: "\f5fc"; }
 .fa-layer-group:before { content: "\f5fd"; }
 .fa-life-ring:before { content: "\f1cd"; }
+.fa-linkedin:before { content: "\f08c"; }
 .fa-linux:before { content: "\f17c"; }
 .fa-magnifying-glass-chart:before { content: "\e522"; }
 .fa-map-location-dot:before { content: "\f5a0"; }

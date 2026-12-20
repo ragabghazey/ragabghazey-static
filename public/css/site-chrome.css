@@ -200,7 +200,7 @@ html[dir="ltr"] .footer-content {
 
 .footer-content {
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 2fr 1fr 1fr;
     gap: 4rem;
     margin-bottom: 3rem;
 }
@@ -369,3 +369,14 @@ html[dir="ltr"] .whatsapp-float {
 @media print {
     .whatsapp-float { display: none !important; }
 }
+
+.footer-social ul { display: flex; flex-direction: column; gap: 0.75rem; }
+.footer-social a {
+    color: var(--text-secondary);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: var(--transition-fast);
+}
+.footer-social a:hover { color: #0a66c2; }
+.footer-social .fa-linkedin { font-size: 1.15rem; color: #0a66c2; }

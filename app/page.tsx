@@ -50,6 +50,7 @@ const jsonLd = {
       url: "https://ragabghazey.com/",
       image: "https://ragabghazey.com/images/profile-560.webp",
       email: "contact@ragabghazey.com",
+      sameAs: ["https://www.linkedin.com/in/ragabghazey"],
       jobTitle: "مطور منصات وأنظمة أعمال",
       description: "مطور يبني منصات SaaS وأنظمة أعمال وحلول أتمتة واستخراج بيانات.",
       knowsLanguage: ["ar", "en"],

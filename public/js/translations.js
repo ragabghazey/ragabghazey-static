@@ -194,6 +194,7 @@ const translations = {
         // Footer
         footer_desc: 'مطور ويب متخصص في استخراج البيانات والأتمتة',
         footer_links: 'روابط سريعة',
+        footer_follow: 'تابعني',
         footer_privacy: 'سياسة الخصوصية',
         footer_copyright: '© 2026 رجب غازي. جميع الحقوق محفوظة.',
         
@@ -443,6 +444,7 @@ const translations = {
         // Footer
         footer_desc: 'Web Developer specializing in data extraction and automation',
         footer_links: 'Quick Links',
+        footer_follow: 'Follow me',
         footer_privacy: 'Privacy Policy',
         footer_copyright: '© 2026 Ragab Ghazey. All rights reserved.',
         
