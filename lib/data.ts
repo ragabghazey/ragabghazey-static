@@ -248,6 +248,10 @@ export const testimonials: Testimonial[] = [
 
 export const testimonialsCount = testimonials.length;
 
+// Positive reviews on the platforms themselves (81 on Khamsat + 3 on Upwork).
+// The list above is a selection of them, so headline numbers use this.
+export const positiveReviews = 84;
+
 export const siteUrl = "https://ragabghazey.com";
 export const contactEmail = "contact@ragabghazey.com";
 export const whatsappNumber = "201036861414";

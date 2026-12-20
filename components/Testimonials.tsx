@@ -1,4 +1,4 @@
-import { testimonials, testimonialsCount } from "@/lib/data";
+import { positiveReviews, testimonials } from "@/lib/data";
 
 export default function Testimonials() {
   return (
@@ -9,8 +9,8 @@ export default function Testimonials() {
           <span data-translate="testimonials_title">آراء العملاء</span>
         </h2>
         <p className="section-subtitle">
-          <span className="testimonial-count">{testimonialsCount}+</span>{" "}
-          <span data-translate="testimonials_subtitle">تقييم إيجابي من عملاء محليين ودوليين</span>
+          <span className="testimonial-count">{positiveReviews}</span>{" "}
+          <span data-translate="testimonials_subtitle">تقييمًا إيجابيًا على خمسات وUpwork</span>
         </p>
         {/* Show the first rows only; the checkbox reveals the rest without
             any JavaScript, so it cannot clash with main.js or hydration. */}
@@ -47,7 +47,7 @@ export default function Testimonials() {
         </div>
         <div className="testimonials-more">
           <label htmlFor="testimonials-more" className="btn btn-outline">
-            <span data-translate="testimonials_more">عرض كل التقييمات</span> ({testimonialsCount})
+            <span data-translate="testimonials_more">عرض المزيد من التقييمات</span>
           </label>
         </div>
       </div>
