@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="ar" dir="rtl">
+    <html lang="ar" dir="rtl" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -55,7 +55,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             They all style body, h1, p and .btn differently, so loading them
             together lets the last one (404.css) reshape every page. */}
       </head>
-      <body>
+      <body suppressHydrationWarning>
         {children}
         <script src="/js/translations.js"></script>
         <script src="/js/main.js"></script>

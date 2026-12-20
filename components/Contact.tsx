@@ -47,14 +47,16 @@ export default function Contact() {
             </div>
             <div className="form-row">
               <div className="form-group">
-                <label htmlFor="company" data-translate="form_company">
-                  الشركة / النشاط <span className="optional" data-translate="form_optional">(اختياري)</span>
+                <label htmlFor="company">
+                  <span data-translate="form_company">الشركة / النشاط</span>{" "}
+                  <span className="optional" data-translate="form_optional">(اختياري)</span>
                 </label>
                 <input type="text" id="company" name="company" data-translate="form_company_placeholder" placeholder="اسم شركتك أو نشاطك" />
               </div>
               <div className="form-group">
-                <label htmlFor="whatsapp" data-translate="form_whatsapp">
-                  واتساب <span className="optional" data-translate="form_optional">(اختياري)</span>
+                <label htmlFor="whatsapp">
+                  <span data-translate="form_whatsapp">واتساب</span>{" "}
+                  <span className="optional" data-translate="form_optional">(اختياري)</span>
                 </label>
                 <input type="tel" id="whatsapp" name="whatsapp" inputMode="tel" data-translate="form_whatsapp_placeholder" placeholder="مع مفتاح الدولة" />
               </div>
@@ -74,8 +76,9 @@ export default function Contact() {
                 </select>
               </div>
               <div className="form-group">
-                <label htmlFor="budget" data-translate="form_budget">
-                  الميزانية التقريبية <span className="optional" data-translate="form_optional">(اختياري)</span>
+                <label htmlFor="budget">
+                  <span data-translate="form_budget">الميزانية التقريبية</span>{" "}
+                  <span className="optional" data-translate="form_optional">(اختياري)</span>
                 </label>
                 <select id="budget" name="budget">
                   <option value="" data-translate="form_not_sure">لسه مش محدد</option>

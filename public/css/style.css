@@ -1636,7 +1636,8 @@ html {
 
 .stack-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    /* Four groups: two rows of two instead of three and a stray one */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.25rem;
     max-width: 1000px;
     margin: 0 auto;
@@ -1681,6 +1682,7 @@ html {
 }
 
 @media (max-width: 640px) {
+    .stack-grid { grid-template-columns: 1fr; }
     .stack-section { padding: 4rem 0; }
     .stack-group { padding: 1.25rem; }
 }
@@ -1807,3 +1809,12 @@ html {
 .testimonials-more-toggle:focus-visible ~ .testimonials-more label { outline: 2px solid var(--primary); outline-offset: 3px; }
 .testimonials-more-toggle:checked ~ .testimonials-more { display: none; }
 .testimonials { position: relative; }
+
+/* An odd last service card sits centred under the others, not alone on one side */
+@media (min-width: 769px) {
+    .services-grid > .service-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - .75rem);
+    }
+}

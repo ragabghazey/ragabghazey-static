@@ -26,7 +26,9 @@ export default function Services() {
               <ul className="service-features">
                 {service.features.map((feature, j) => (
                   <li key={feature} data-translate={`service${i + 1}_feature${j + 1}`}>
-                    <i className="fas fa-check"></i> {feature}
+                    {/* One text node, like the markup translations.js writes in, so
+                        React sees the same DOM when it hydrates. */}
+                    <i className="fas fa-check"></i>{" " + feature}
                   </li>
                 ))}
               </ul>
